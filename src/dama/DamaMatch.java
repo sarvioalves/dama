@@ -25,6 +25,7 @@ public class DamaMatch {
     private void initialSetup(){
         board.placePiece(new Peca(board, Color.WHITE), new Position(2,1));
         board.placePiece(new Peca(board, Color.BLACK), new Position(0,4));
+        board.placePiece(new Peca(board, Color.BLACK), new Position(0,4));
     }
 
 }
