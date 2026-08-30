@@ -26,9 +26,19 @@ public class DamaMatch {
     }
 
     private void initialSetup(){
-        placeNewPiece('b', 6, new Peca(board, Color.WHITE));
-        placeNewPiece('e', 8, new Peca(board, Color.WHITE));
+        placeNewPiece('c', 1, new Peca(board, Color.WHITE));
+        placeNewPiece('c', 2, new Peca(board, Color.WHITE));
+        placeNewPiece('d', 2, new Peca(board, Color.WHITE));
+        placeNewPiece('e', 2, new Peca(board, Color.WHITE));
         placeNewPiece('e', 1, new Peca(board, Color.WHITE));
+        placeNewPiece('d', 1, new Peca(board, Color.WHITE));
+
+        placeNewPiece('c', 7, new Peca(board, Color.BLACK));
+        placeNewPiece('c', 8, new Peca(board, Color.BLACK));
+        placeNewPiece('d', 7, new Peca(board, Color.BLACK));
+        placeNewPiece('e', 7, new Peca(board, Color.BLACK));
+        placeNewPiece('e', 8, new Peca(board, Color.BLACK));
+        placeNewPiece('d', 8, new Peca(board, Color.BLACK));
     }
 
 }
