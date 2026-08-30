@@ -1,7 +1,6 @@
 package dama;
 
 import boardgame.Board;
-import boardgame.Position;
 import dama.pieces.Peca;
 
 public class DamaMatch {
@@ -22,10 +21,14 @@ public class DamaMatch {
         return mat;
     }
 
+    private void placeNewPiece(char column, int row, DamaPiece piece){
+        board.placePiece(piece, new DamaPosition(column, row).toPosition());
+    }
+
     private void initialSetup(){
-        board.placePiece(new Peca(board, Color.WHITE), new Position(2,1));
-        board.placePiece(new Peca(board, Color.BLACK), new Position(0,4));
-        board.placePiece(new Peca(board, Color.BLACK), new Position(0,4));
+        placeNewPiece('b', 6, new Peca(board, Color.WHITE));
+        placeNewPiece('e', 8, new Peca(board, Color.WHITE));
+        placeNewPiece('e', 1, new Peca(board, Color.WHITE));
     }
 
 }
