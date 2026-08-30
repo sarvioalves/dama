@@ -1,12 +1,12 @@
-package chess;
+package dama;
 
 import boardgame.Board;
 import boardgame.Piece;
 
-public class ChessPiece extends Piece{
+public class DamaPiece extends Piece{
     private  Color color;
 
-    public ChessPiece(Board board, Color color) {
+    public DamaPiece(Board board, Color color) {
         super(board);
         this.color = color;
     }

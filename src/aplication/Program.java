@@ -1,13 +1,11 @@
 package aplication;
 
-import boardgame.Board;
-import boardgame.Position;
-import chess.ChessMatch;
+import dama.DamaMatch;
 
 public class Program {
     public static void main(String[] args) {
 
-        ChessMatch chessMatch = new ChessMatch();
+        DamaMatch chessMatch = new DamaMatch();
          UI.printBoard(chessMatch.getPieces());
     }
 }

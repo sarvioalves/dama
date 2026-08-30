@@ -1,4 +1,4 @@
-package chess;
+package dama;
 
 public enum Color {
     BLACK,
